@@ -1,0 +1,947 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>蛙趣视频_蛙趣视频在线观看_蛙趣视频高清资源站</title>
+<meta name="description" content="蛙趣视频是面向中文用户的高清短视频与剧集在线观看平台，提供蛙趣视频在线观看、分类筛选、热门榜单与创作者投稿入口，清晰流畅、无广告干扰。">
+<meta name="keywords" content="蛙趣视频,蛙趣视频在线观看,蛙趣视频高清资源,短视频平台,在线视频观看">
+<meta name="theme-color" content="#0f3f7a">
+<link rel="canonical" href="https://www.waquvideo.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "蛙趣视频",
+  "alternateName": "蛙趣视频在线观看",
+  "url": "https://www.waquvideo.example/",
+  "description": "蛙趣视频是面向中文用户的高清短视频与剧集在线观看平台。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.waquvideo.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "蛙趣视频",
+  "url": "https://www.waquvideo.example/",
+  "logo": "https://www.waquvideo.example/logo.png",
+  "slogan": "把好内容留在这里",
+  "foundingDate": "2019-05-20",
+  "areaServed": "CN"
+}
+</script>
+<style>
+:root{
+  --brand:#0f3f7a;
+  --brand-2:#1f6fd0;
+  --brand-3:#3ea0f0;
+  --accent:#f4a33b;
+  --accent-2:#ffd07a;
+  --ink:#16202e;
+  --ink-2:#3b4a5c;
+  --ink-3:#6b7a8c;
+  --bg:#f4f7fb;
+  --bg-2:#eaf0f7;
+  --card:#ffffff;
+  --line:#dbe4ef;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,63,122,.10);
+  --shadow-hover:0 18px 44px rgba(15,63,122,.18);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover{color:var(--brand);}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;}
+p{margin:0 0 1em;}
+ul{margin:0 0 1em;padding-left:1.2em;}
+.wrap{width:min(1160px,92vw);margin:0 auto;}
+.skip{
+  position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;
+  padding:.6rem 1rem;border-radius:0 0 10px 0;z-index:200;
+}
+.skip:focus{left:0;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+
+/* ============ Header ============ */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1rem;
+  padding:.7rem 0;flex-wrap:wrap;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.35rem;font-weight:800;letter-spacing:.5px;color:var(--brand);
+  white-space:nowrap;
+}
+.logo-mark{
+  width:36px;height:36px;border-radius:12px;
+  background:linear-gradient(135deg,var(--brand-3),var(--brand));
+  display:grid;place-items:center;color:#fff;font-size:1rem;
+  box-shadow:0 6px 16px rgba(31,111,208,.35);
+}
+.main-nav{
+  display:flex;gap:.25rem;flex-wrap:wrap;margin-left:auto;
+}
+.main-nav a{
+  padding:.45rem .8rem;border-radius:999px;
+  color:var(--ink-2);font-weight:600;font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a.active{
+  background:var(--bg-2);color:var(--brand);
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--brand);
+  width:44px;height:44px;border-radius:12px;font-size:1.2rem;cursor:pointer;
+  margin-left:auto;transition:.2s;
+}
+.nav-toggle:hover{background:var(--bg-2);}
+.header-search{
+  display:flex;align-items:center;gap:.4rem;
+  background:var(--bg-2);border-radius:999px;padding:.25rem .35rem .25rem .9rem;
+  min-width:190px;flex:0 1 250px;
+}
+.header-search input{
+  border:none;background:transparent;font-size:.95rem;color:var(--ink);
+  outline:none;width:100%;font-family:inherit;
+}
+.header-search button{
+  border:none;background:var(--brand-2);color:#fff;border-radius:999px;
+  padding:.4rem .85rem;font-size:.88rem;cursor:pointer;font-family:inherit;
+  transition:background .2s;
+}
+.header-search button:hover{background:var(--brand);}
+
+/* ============ Hero ============ */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#0f3f7a 0%,#1a5cae 45%,#2e86e0 100%);
+  color:#fff;padding:3.2rem 0 4rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(244,163,59,.28),transparent 45%),
+             radial-gradient(circle at 8% 88%,rgba(62,160,240,.30),transparent 42%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;}
+.hero h1{
+  font-size:clamp(1.7rem,4.2vw,2.7rem);font-weight:800;
+  letter-spacing:.5px;margin-bottom:.7rem;
+}
+.hero-tag{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.34);
+  padding:.25rem .8rem;border-radius:999px;font-size:.85rem;margin-bottom:1rem;
+  letter-spacing:.4px;
+}
+.hero p.lead{font-size:1.02rem;color:rgba(255,255,255,.92);max-width:44ch;margin-bottom:1.5rem;}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.4rem;border-radius:999px;font-weight:700;font-size:.96rem;
+  cursor:pointer;border:none;font-family:inherit;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#2b1c00;box-shadow:0 10px 24px rgba(244,163,59,.4);}
+.btn-primary:hover{background:var(--accent-2);transform:translateY(-2px);color:#2b1c00;}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.45);}
+.btn-ghost:hover{background:rgba(255,255,255,.24);transform:translateY(-2px);color:#fff;}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);
+  border-radius:var(--radius);padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-stats div{text-align:center;}
+.hero-stats strong{display:block;font-size:1.45rem;font-weight:800;letter-spacing:.5px;}
+.hero-stats span{font-size:.8rem;color:rgba(255,255,255,.82);}
+
+/* ============ Section base ============ */
+section{padding:3.2rem 0;}
+.section-head{max-width:60ch;margin-bottom:1.8rem;}
+.section-head h2{
+  font-size:clamp(1.35rem,2.8vw,1.85rem);font-weight:800;color:var(--ink);
+  display:inline-flex;align-items:center;gap:.6rem;
+}
+.section-head h2::before{
+  content:"";width:6px;height:1.15em;border-radius:4px;
+  background:linear-gradient(180deg,var(--brand-3),var(--brand));
+  display:inline-block;
+}
+.section-head p{color:var(--ink-2);font-size:.98rem;margin-top:.5rem;}
+.alt-bg{background:#fff;border-block:1px solid var(--line);}
+
+/* ============ Filters ============ */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;font-size:.9rem;cursor:pointer;
+  font-family:inherit;font-weight:600;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-3);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.filter-note{font-size:.85rem;color:var(--ink-3);margin-left:auto;}
+
+/* ============ Cards ============ */
+.card-grid{
+  display:grid;gap:1.3rem;
+  grid-template-columns:repeat(auto-fill,minmax(250px,1fr));
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#bfd6ee;}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--bg-2);}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .35s;}
+.card:hover .card-media img{transform:scale(1.06);}
+.badge{
+  position:absolute;top:.65rem;left:.65rem;background:rgba(15,63,122,.9);color:#fff;
+  font-size:.75rem;padding:.2rem .55rem;border-radius:8px;font-weight:600;
+  letter-spacing:.3px;
+}
+.badge.hot{background:#e0443c;}
+.badge.new{background:#1f9d6b;}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{font-size:1.05rem;font-weight:700;margin-bottom:.35rem;}
+.card-body p{font-size:.9rem;color:var(--ink-2);flex:1;}
+.card-meta{font-size:.8rem;color:var(--ink-3);display:flex;gap:.7rem;margin-bottom:.6rem;}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:.3rem;}
+.act{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.32rem .78rem;font-size:.82rem;cursor:pointer;
+  font-family:inherit;display:inline-flex;align-items:center;gap:.3rem;transition:.2s;
+}
+.act:hover{border-color:var(--brand-3);color:var(--brand);background:#f4f9ff;}
+.act.liked{background:#fff1ee;border-color:#ffb3a7;color:#d93b2b;}
+.act.saved{background:#eef7ff;border-color:#9ec9f2;color:var(--brand);}
+.empty-msg{
+  grid-column:1/-1;text-align:center;color:var(--ink-3);padding:2rem;
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* ============ Content / prose ============ */
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:start;}
+.prose h2{font-size:1.5rem;font-weight:800;}
+.prose p{color:var(--ink-2);font-size:.98rem;}
+.info-box{
+  background:linear-gradient(160deg,#ffffff,#eef5fd);
+  border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+}
+.info-box h3{font-size:1.08rem;color:var(--brand);margin-bottom:.7rem;}
+.info-list{list-style:none;padding:0;margin:0;}
+.info-list li{
+  display:flex;gap:.6rem;padding:.55rem 0;border-bottom:1px dashed var(--line);
+  font-size:.92rem;color:var(--ink-2);
+}
+.info-list li:last-child{border-bottom:none;}
+.info-list li::before{content:"◆";color:var(--brand-3);font-size:.7rem;margin-top:.55rem;}
+
+/* ============ Steps ============ */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step;}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.15rem;position:relative;transition:.22s;
+}
+.step:hover{box-shadow:var(--shadow-hover);transform:translateY(-4px);}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-14px;left:1.1rem;
+  width:32px;height:32px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand-3),var(--brand));
+  color:#fff;font-weight:800;font-size:.95rem;display:grid;place-items:center;
+  box-shadow:0 6px 14px rgba(31,111,208,.3);
+}
+.step h3{font-size:1.02rem;margin-top:.9rem;}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0;}
+
+/* ============ FAQ ============ */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.75rem;overflow:hidden;transition:border-color .2s,box-shadow .2s;
+}
+.faq-item.active{border-color:#a9cdf0;box-shadow:var(--shadow);}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font-family:inherit;
+  padding:1.05rem 1.2rem;font-size:1rem;font-weight:700;color:var(--ink);
+  cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q::after{content:"+";font-size:1.3rem;color:var(--brand-2);font-weight:400;transition:transform .25s;}
+.faq-item.active .faq-q::after{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;}
+.faq-a p{padding:0 1.2rem 1.1rem;margin:0;color:var(--ink-2);font-size:.94rem;}
+
+/* ============ Community / Blog ============ */
+.note-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.note{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;transition:.22s;
+}
+.note:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#bfd6ee;}
+.note .date{font-size:.78rem;color:var(--ink-3);letter-spacing:.3px;}
+.note h3{font-size:1.05rem;margin:.4rem 0 .5rem;}
+.note p{font-size:.9rem;color:var(--ink-2);margin:0;}
+
+/* ============ Footer ============ */
+.site-footer{
+  background:#10233c;color:#c7d6e8;padding:2.8rem 0 1.4rem;margin-top:0;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.8rem;letter-spacing:.4px;}
+.site-footer a{color:#a9c3de;font-size:.9rem;display:block;padding:.22rem 0;transition:.2s;}
+.site-footer a:hover{color:var(--accent-2);}
+.site-footer p{font-size:.9rem;color:#a9c3de;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;font-size:.82rem;color:#8fa9c4;
+}
+
+/* ============ Floating ============ */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(15,63,122,.35);opacity:0;pointer-events:none;
+  transition:opacity .28s,transform .28s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(-4px);}
+.to-top:hover{background:var(--brand-2);}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#16202e;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;box-shadow:0 12px 30px rgba(0,0,0,.3);opacity:0;
+  pointer-events:none;transition:.3s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* ============ Modal ============ */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,35,60,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:150;
+  backdrop-filter:blur(3px);
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;
+  padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+  animation:pop .22s ease;
+}
+@keyframes pop{from{transform:scale(.95);opacity:0;}to{transform:scale(1);opacity:1;}}
+.modal h3{color:var(--brand);font-size:1.2rem;margin-bottom:.6rem;}
+.modal p{font-size:.93rem;color:var(--ink-2);}
+.modal textarea,.modal input{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.65rem .8rem;
+  font-family:inherit;font-size:.94rem;margin-bottom:.8rem;color:var(--ink);
+  background:var(--bg);resize:vertical;
+}
+.modal-actions{display:flex;gap:.7rem;justify-content:flex-end;margin-top:.4rem;}
+.btn-plain{background:var(--bg-2);color:var(--ink-2);}
+.btn-plain:hover{background:var(--line);}
+
+/* ============ Responsive ============ */
+@media (max-width:1024px){
+  .split{grid-template-columns:1fr;gap:1.8rem;}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .note-grid{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .hero-inner{grid-template-columns:1fr;gap:1.6rem;}
+  .hero{padding:2.4rem 0 3rem;}
+  .nav-toggle{display:block;}
+  .main-nav{
+    flex-basis:100%;flex-direction:column;gap:.2rem;
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+    margin-left:0;
+  }
+  .main-nav.open{max-height:320px;padding-top:.5rem;}
+  .main-nav a{padding:.6rem .9rem;}
+  .header-search{order:3;flex:1 1 100%;}
+  .hero-stats{grid-template-columns:repeat(3,1fr);gap:.4rem;padding:.85rem;}
+  .hero-stats strong{font-size:1.15rem;}
+  .steps{grid-template-columns:1fr;}
+  .note-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  section{padding:2.4rem 0;}
+  body{font-size:15.5px;}
+  .filter-note{margin-left:0;flex-basis:100%;}
+}
+@media (max-width:420px){
+  .card-grid{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:1fr;gap:.7rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="蛙趣视频首页">
+      <span class="logo-mark" aria-hidden="true">蛙</span>
+      <span>蛙趣视频</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="站内导航">
+      <a href="#hot">热门推荐</a>
+      <a href="#channels">内容频道</a>
+      <a href="#howto">观看指南</a>
+      <a href="#creator">创作者计划</a>
+      <a href="#faq">常见问题</a>
+      <a href="#news">站内资讯</a>
+    </nav>
+    <form class="header-search" id="searchForm" role="search" aria-label="站内搜索">
+      <input type="search" id="searchInput" placeholder="搜索影片、频道、创作者" aria-label="输入关键词搜索">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="hero-tag">蛙趣视频 · 高清在线观看</span>
+        <h1>蛙趣视频：把好内容留在你的收藏夹里</h1>
+        <p class="lead">蛙趣视频专注中文用户的短视频与剧集在线观看体验，日更三千条内容，覆盖纪实、生活、知识、剧情、音乐与动画六大频道。打开即播，清晰稳定，找到值得反复观看的那一条。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#hot">浏览热门推荐</a>
+          <a class="btn btn-ghost" href="#creator">加入创作者计划</a>
+        </div>
+      </div>
+      <div class="hero-stats" aria-label="平台数据概览">
+        <div><strong>48万+</strong><span>在线片库</span></div>
+        <div><strong>3.2万</strong><span>认证创作者</span></div>
+        <div><strong>760万</strong><span>月活跃用户</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="hot">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>本周热门推荐</h2>
+        <p>根据近七天播放完成率与收藏增长综合排序，可按频道筛选。点击卡片上的收藏或点赞，状态会实时保留在当前页面。</p>
+      </div>
+      <div class="filter-bar" id="filterBar">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="纪实">纪实</button>
+        <button class="chip" data-filter="生活">生活</button>
+        <button class="chip" data-filter="知识">知识</button>
+        <button class="chip" data-filter="剧情">剧情</button>
+        <button class="chip" data-filter="音乐">音乐</button>
+        <button class="chip" data-filter="动画">动画</button>
+        <span class="filter-note" id="filterNote">当前展示 6 条内容</span>
+      </div>
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-cat="纪实">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/wq-doc-01/640/400" alt="蛙趣视频纪实频道《海雾里的灯塔》渔港清晨画面" loading="lazy" width="640" height="400">
+            <span class="badge hot">热播</span>
+          </div>
+          <div class="card-body">
+            <h3>海雾里的灯塔</h3>
+            <div class="card-meta"><span>纪实</span><span>24 分钟</span><span>本周 182 万播放</span></div>
+            <p>跟随三名值守员完成一次为期七天的灯塔交接，记录潮汐、雾气与深夜的雷达回波。</p>
+            <div class="card-actions">
+              <button class="act like-btn" data-count="2173" aria-live="polite">♥ 点赞 <span>2173</span></button>
+              <button class="act save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="生活">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/wq-life-02/640/400" alt="蛙趣视频生活频道《一人食的第109天》厨房灶台特写" loading="lazy" width="640" height="400">
+            <span class="badge new">新上线</span>
+          </div>
+          <div class="card-body">
+            <h3>一人食的第109天</h3>
+            <div class="card-meta"><span>生活</span><span>11 分钟</span><span>本周 96 万播放</span></div>
+            <p>十五分钟做完一荤一素，从备菜到洗碗的完整流程，附三套低成本食材替换方案。</p>
+            <div class="card-actions">
+              <button class="act like-btn" data-count="1548" aria-live="polite">♥ 点赞 <span>1548</span></button>
+              <button class="act save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="知识">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/wq-know-03/640/400" alt="蛙趣视频知识频道《一枚硬币的旅行》硬币与地图组合画面" loading="lazy" width="640" height="400">
+            <span class="badge">精选</span>
+          </div>
+          <div class="card-body">
+            <h3>一枚硬币的旅行</h3>
+            <div class="card-meta"><span>知识</span><span>17 分钟</span><span>本周 143 万播放</span></div>
+            <p>用一枚硬币串联起铸造、流通、回收三条链条，讲清楚人们每天使用却很少注意的经济细节。</p>
+            <div class="card-actions">
+              <button class="act like-btn" data-count="2896" aria-live="polite">♥ 点赞 <span>2896</span></button>
+              <button class="act save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="剧情">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/wq-drama-04/640/400" alt="蛙趣视频剧情频道《末班车站》雨夜站台场景" loading="lazy" width="640" height="400">
+            <span class="badge hot">热播</span>
+          </div>
+          <div class="card-body">
+            <h3>末班车站</h3>
+            <div class="card-meta"><span>剧情</span><span>32 分钟</span><span>本周 210 万播放</span></div>
+            <p>一场雨夜误点让两个陌生人在末班车前的四十分钟里交换了各自押箱底的故事。</p>
+            <div class="card-actions">
+              <button class="act like-btn" data-count="3312" aria-live="polite">♥ 点赞 <span>3312</span></button>
+              <button class="act save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="音乐">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/wq-music-05/640/400" alt="蛙趣视频音乐频道《地下二层的排练室》乐队排练现场" loading="lazy" width="640" height="400">
+            <span class="badge new">新上线</span>
+          </div>
+          <div class="card-body">
+            <h3>地下二层的排练室</h3>
+            <div class="card-meta"><span>音乐</span><span>19 分钟</span><span>本周 74 万播放</span></div>
+            <p>四支尚未签约的乐队共用一个排练室，从调音、改词到第一次登台，全程无剪辑记录。</p>
+            <div class="card-actions">
+              <button class="act like-btn" data-count="1207" aria-live="polite">♥ 点赞 <span>1207</span></button>
+              <button class="act save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="动画">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/wq-anim-06/640/400" alt="蛙趣视频动画频道《纸上飞行记》手绘飞机与云层画面" loading="lazy" width="640" height="400">
+            <span class="badge">精选</span>
+          </div>
+          <div class="card-body">
+            <h3>纸上飞行记</h3>
+            <div class="card-meta"><span>动画</span><span>08 分钟</span><span>本周 128 万播放</span></div>
+            <p>一支钢笔、一叠稿纸，画出一架会飞的纸飞机，以及它越过的十二座城市。</p>
+            <div class="card-actions">
+              <button class="act like-btn" data-count="1955" aria-live="polite">♥ 点赞 <span>1955</span></button>
+              <button class="act save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="channels" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>六大内容频道</h2>
+        <p>蛙趣视频的内容分类不按长短，而按收看的动机来划分。每一条片子上线前都会经过清晰度、字幕完整性与原始素材审核三道检查。</p>
+      </div>
+      <div class="split">
+        <div class="prose">
+          <h3>纪实：真实的时间尺度</h3>
+          <p>纪实频道坚持不做压缩叙述。一部片子从立项到上线通常需要三到六周，拍摄者必须提供完整的时间线，蛙趣视频的编审会核对每一处时间标注。你会发现这里的内容节奏比常见的短视频慢一些，但它记录的是完整的过程，而不是被截断的片段。</p>
+          <h3>生活：可以马上动手的内容</h3>
+          <p>生活频道围绕都市人的日常展开，家务整理、家庭维修、厨房备菜、通勤效率，都是这个频道的高频主题。每一条内容都要求给出可执行步骤和最低成本替代方案，避免出现只展示结果却给不出方法的情况。</p>
+          <h3>知识：把复杂讲成能听懂的话</h3>
+          <p>知识频道偏爱从日常物件切入，一枚硬币、一段铁轨、一张电影票都能成为入口。创作者需要在脚本里标出关键事实的来源类别，编审据此判断是否存在过度简化。</p>
+        </div>
+        <aside class="info-box">
+          <h3>频道观看贴士</h3>
+          <ul class="info-list">
+            <li>支持按频道、时长、清晰度组合筛选，结果实时刷新</li>
+            <li>观看记录保存在本地，换设备后可凭账号同步</li>
+            <li>移动端默认启用省流模式，可手动切换到高清</li>
+            <li>播放页提供章节标记，长片可直接跳转到关注段落</li>
+            <li>评论区分层折叠，长评可展开阅读完整内容</li>
+            <li>不插入贴片广告，片头片尾不打断观看节奏</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="howto">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>蛙趣视频在线观看指南</h2>
+        <p>四个步骤完成从搜索到收藏的全过程，手机上同样适用。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>打开与登录</h3>
+          <p>访问蛙趣视频首页，可在不登录状态下浏览全部公开内容，登录后解锁观看记录同步与收藏夹云端备份。</p>
+        </div>
+        <div class="step">
+          <h3>搜索与筛选</h3>
+          <p>在顶部搜索框输入片名、频道或创作者名字，也可以直接点击下方频道标签，页面会即时过滤出匹配内容。</p>
+        </div>
+        <div class="step">
+          <h3>选择清晰度</h3>
+          <p>播放器右下角可切换流畅、高清、原画三档。弱网环境建议使用流畅档，字幕与弹幕仍会保持正常加载。</p>
+        </div>
+        <div class="step">
+          <h3>收藏与回看</h3>
+          <p>点击卡片上的收藏，内容会进入个人片单；点赞数会随你的操作即时变化，便于判断这条内容是否值得再看一遍。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="creator" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>创作者计划</h2>
+        <p>蛙趣视频希望把创作的门槛降到最低，同时把内容的尊重提到最高。以下是关于投稿与合作的常见说明。</p>
+      </div>
+      <div class="split">
+        <div class="prose">
+          <h3>谁能加入</h3>
+          <p>无论你是记录一条街的日常，还是完成一部二十五分钟的剧情短片，只要素材清晰、内容原创，都可以提交入库申请。蛙趣视频为独立创作者保留独立的作品页，不强制要求加入独家合作。</p>
+          <h3>审核与上线节奏</h3>
+          <p>提交后四十八小时内完成初审，主要核查清晰度、字幕与素材授权情况。通过初审的内容会在七十二小时内的一个固定时段集中上线，既保证更新节奏的稳定性，也给创作者留出调整封面与标题的时间。</p>
+          <h3>收益与数据</h3>
+          <p>创作者后台可以查看完整数据面板，包含播放完成率、平均观看时长、收藏转化与评论情绪分布。分成的计算方式按有效观看时长计费，不以点击率作为唯一指标，这一点在蛙趣视频的内容策略里始终没有改变。</p>
+          <h3>投稿入口</h3>
+          <p>点击下方按钮可以打开投稿表单，填写作品名称、频道类别与素材链接，我们会将后续的沟通方式发送到你所填写的邮箱。</p>
+          <p><button class="btn btn-primary" id="openSubmit">打开投稿表单</button></p>
+        </div>
+        <aside class="info-box">
+          <h3>当期合作重点</h3>
+          <ul class="info-list">
+            <li>城市记录主题：征集 2026 年冬季的城市日常素材</li>
+            <li>技术教程主题：欢迎愿意公开步骤与参数的教学内容</li>
+            <li>音乐现场主题：小型 Live 与排练室记录优先</li>
+            <li>动画短片主题：手绘、定格与二维叙事作品</li>
+            <li>新人扶持：前三条作品可获得额外流量推荐位</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>常见问题</h2>
+        <p>下面整理了用户在蛙趣视频使用过程中最常提出的几个问题，点击标题可展开完整解答。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">蛙趣视频需要注册才能观看吗？</button>
+          <div class="faq-a"><p>不需要。首页推荐、频道列表与大部分公开内容都可以直接观看。注册主要用于同步观看记录、收藏夹与投稿作品管理。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">播放时出现卡顿怎么办？</button>
+          <div class="faq-a"><p>可以在播放器右下角将清晰度切换到流畅档，或检查当前网络是否处于弱信号状态。蛙趣视频采用自适应码率，网络恢复后会自动回到更高清晰度。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收藏的内容会不会丢失？</button>
+          <div class="faq-a"><p>未登录状态下收藏保存在本地浏览器，清理缓存后会失效；登录状态下收藏会同步到账号，换设备登录后仍然可见。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何联系内容团队或反馈问题？</button>
+          <div class="faq-a"><p>页面底部提供了反馈邮箱与投稿入口。提交问题时请尽量描述片名、时间点与设备型号，便于快速定位。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">创作者投稿需要提供哪些材料？</button>
+          <div class="faq-a"><p>需要提供作品名称、频道类别、成片链接或原始文件、字幕文件与素材授权说明。涉及音乐与字体时，请附上授权凭证。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>站内资讯与内容观察</h2>
+        <p>蛙趣视频内容团队每月更新一次观察记录，聊聊哪些内容值得多看一遍。</p>
+      </div>
+      <div class="note-grid">
+        <article class="note">
+          <span class="date">2026 年 12 月 1 日</span>
+          <h3>冬季片单上线，纪实频道扩容三成</h3>
+          <p>本季片单新增四十余部纪实内容，主题集中在冬季水域、夜间交通与手工制造。所有片子均标注拍摄周期与原始素材比例。</p>
+        </article>
+        <article class="note">
+          <span class="date">2026 年 11 月 24 日</span>
+          <h3>播放器章节标记全面开放</h3>
+          <p>时长超过二十分钟的内容现在支持章节跳转，创作者可在投稿时自主标注关键节点，观众无需拖动进度条即可直达。</p>
+        </article>
+        <article class="note">
+          <span class="date">2026 年 11 月 16 日</span>
+          <h3>生活频道推出步骤化模板</h3>
+          <p>针对厨房与家庭维修类内容，蛙趣视频提供统一的步骤模板，要求每条内容至少给出三个可执行步骤与一个替代方案。</p>
+        </article>
+        <article class="note">
+          <span class="date">2026 年 11 月 8 日</span>
+          <h3>音乐频道新增排练室专题</h3>
+          <p>专题聚焦尚未签约的小型乐队，完整记录排练、编曲与首次登台的过程，不采用高潮剪辑方式呈现。</p>
+        </article>
+        <article class="note">
+          <span class="date">2026 年 10 月 29 日</span>
+          <h3>动画短片扶持计划公布</h3>
+          <p>面向手绘与定格创作者开放资源支持，包括声音后期与字幕翻译服务，作品上线后进入首页推荐位轮换。</p>
+        </article>
+        <article class="note">
+          <span class="date">2026 年 10 月 20 日</span>
+          <h3>观看记录跨端同步进入测试</h3>
+          <p>登录账号后，手机端与平板端的播放进度将自动同步。测试阶段支持手动关闭该功能，以保留独立观看偏好。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>蛙趣视频</h4>
+        <p>蛙趣视频是一个面向中文用户的高清短视频与剧集在线观看平台，坚持原创优先、清晰优先、观看体验优先。片库每日更新，内容覆盖纪实、生活、知识、剧情、音乐与动画六大频道。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <a href="#hot">热门推荐</a>
+        <a href="#channels">内容频道</a>
+        <a href="#howto">观看指南</a>
+        <a href="#creator">创作者计划</a>
+        <a href="#faq">常见问题</a>
+      </div>
+      <div>
+        <h4>内容频道</h4>
+        <a href="#channels">纪实频道</a>
+        <a href="#channels">生活频道</a>
+        <a href="#channels">知识频道</a>
+        <a href="#channels">剧情频道</a>
+        <a href="#channels">音乐频道</a>
+      </div>
+      <div>
+        <h4>联系与反馈</h4>
+        <a href="#creator">投稿入口</a>
+        <a href="#faq">问题反馈</a>
+        <a href="#news">站内资讯</a>
+        <a href="#top">回到页面顶部</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 蛙趣视频 · 蛙趣视频在线观看 · 高清资源站</span>
+      <span>内容均来自合作创作者，仅供学习与交流使用</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <h3 id="submitTitle">蛙趣视频投稿表单</h3>
+    <p>填写以下信息，我们会在两个工作日内通过邮箱与你联系。</p>
+    <input type="text" id="subTitle" placeholder="作品名称，例如：海雾里的灯塔" aria-label="作品名称">
+    <input type="text" id="subChannel" placeholder="频道类别，例如：纪实 / 生活 / 知识" aria-label="频道类别">
+    <textarea id="subLink" rows="3" placeholder="素材链接或原始文件说明" aria-label="素材链接"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-plain" id="closeSubmit" type="button">稍后再填</button>
+      <button class="btn btn-primary" id="sendSubmit" type="button">提交作品</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if (mainNav.classList.contains('open')) {
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰';
+      }
+    });
+  });
+
+  /* 频道筛选 */
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  var filterNote = document.getElementById('filterNote');
+  function applyFilter(cat){
+    var count = 0;
+    cards.forEach(function(card){
+      var match = (cat === 'all') || (card.getAttribute('data-cat') === cat);
+      card.style.display = match ? '' : 'none';
+      if (match) count++;
+    });
+    var empty = document.getElementById('emptyMsg');
+    if (count === 0) {
+      if (!empty) {
+        empty = document.createElement('div');
+        empty.id = 'emptyMsg';
+        empty.className = 'empty-msg';
+        empty.textContent = '该频道暂无内容，请切换其他分类查看。';
+        document.getElementById('cardGrid').appendChild(empty);
+      }
+    } else if (empty) {
+      empty.remove();
+    }
+    filterNote.textContent = '当前展示 ' + count + ' 条内容';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      applyFilter(chip.getAttribute('data-filter'));
+    });
+  });
+
+  /* 搜索过滤 */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var kw = searchInput.value.trim();
+    if (!kw) {
+      toast('请输入搜索关键词');
+      return;
+    }
+    var hit = 0;
+    cards.forEach(function(card){
+      var text = card.textContent + ' ' + card.getAttribute('data-cat');
+      var match = text.indexOf(kw) !== -1;
+      card.style.display = match ? '' : 'none';
+      if (match) hit++;
+    });
+    if (hit === 0) {
+      cards.forEach(function(card){ card.style.display = ''; });
+      filterNote.textContent = '已恢复全部内容';
+      toast('未找到与“' + kw + '”匹配的内容，已显示全部推荐');
+      searchInput.value = '';
+    } else {
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      filterNote.textContent = '搜索“' + kw + '”命中 ' + hit + ' 条内容';
+      document.getElementById('hot').scrollIntoView({behavior:'smooth'});
+    }
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      n = liked ? n + 1 : n - 1;
+      btn.setAttribute('data-count', n);
+      btn.querySelector('span').textContent = n;
+      toast(liked ? '已点赞，感谢你的认可' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已加入收藏夹' : '已从收藏夹移除');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isActive = item.classList.contains('active');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('active');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        other.querySelector('.faq-a').style.maxHeight = '0px';
+      });
+      if (!isActive) {
+        item.classList.add('active');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if (window.scrollY > 520) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 投稿弹窗 */
+  var modal = document.getElementById('submitModal');
+  var openBtn = document.getElementById('openSubmit');
+  var closeBtn = document.getElementById('closeSubmit');
+  var sendBtn = document.getElementById('sendSubmit');
+  function openModal(){
+    modal.classList.add('show');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeModal(){
+    modal.classList.remove('show');
+    document.body.style.overflow = '';
+  }
+  openBtn.addEventListener('click', openModal);
+  closeBtn.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){
+    if (e.target === modal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape' && modal.classList.contains('show')) closeModal();
+  });
+  sendBtn.addEventListener('click', function(){
+    var t = document.getElementById('subTitle').value.trim();
+    if (!t) { toast('请填写作品名称'); return; }
+    closeModal();
+    toast('投稿已提交，感谢你的分享');
+    document.getElementById('subTitle').value = '';
+    document.getElementById('subChannel').value = '';
+    document.getElementById('subLink').value = '';
+  });
+})();
+</script>
+</body>
+</html>
